@@ -1,0 +1,22 @@
+.tabs {
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-start;
+  & > * {
+    flex-shrink: 0;
+  }
+
+  .tabItem {
+    padding: 8px 20px;
+    color: var(--color-text-400);
+    border-radius: 12px;
+
+    font-weight: 700;
+    font-size: 16px;
+
+    &[data-active="true"] {
+      color: var(--color-primary-contrast);
+      background-color: var(--color-primary);
+    }
+  }
+}

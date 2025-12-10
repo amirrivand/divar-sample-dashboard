@@ -1,0 +1,49 @@
+.root {
+  display: block;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(39, 39, 42, 0.9);
+  z-index: 9999;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+
+  body:has(&) {
+    overflow: hidden;
+  }
+
+  &:not([open]) {
+    transition: 0.3s opacity 0.3s ease-out;
+    opacity: 0;
+    pointer-events: none;
+
+    & .paper {
+      transform: translateX(-110%);
+    }
+  }
+
+  & .paper {
+    position: fixed;
+    inset: 0;
+    background-color: var(--color-default);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden;
+
+    transition: transform 0.3s ease-out;
+
+    @media screen and (width >= 1440px) {
+      max-width: var(--breakpoint-mobile);
+      box-shadow: 12px 0px 50px 0px #0000001f, 2px 0px 6px 0px #0000000a;
+      border-radius: 0 var(--round-radius) var(--round-radius) 0;
+      right: auto;
+      left: 0;
+      inset: 24px auto 24px 0;
+    }
+
+    @starting-style {
+      transform: translateX(-110%);
+    }
+  }
+}

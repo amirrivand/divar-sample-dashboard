@@ -1,0 +1,92 @@
+[
+  {
+    "type": "received",
+    "amount": 2900000,
+    "date": "2025-12-09T09:15:00Z",
+    "description": "انتشار تور"
+  },
+  {
+    "type": "received",
+    "amount": 1750000,
+    "date": "2025-12-08T16:42:00Z",
+    "description": "تمدید تور"
+  },
+  {
+    "type": "received",
+    "amount": 3200000,
+    "date": "2025-12-08T11:30:00Z",
+    "description": "انتشار تور"
+  },
+  {
+    "type": "received",
+    "amount": 950000,
+    "date": "2025-12-07T19:20:00Z",
+    "description": "آپلود تصویر"
+  },
+  {
+    "type": "received",
+    "amount": 4800000,
+    "date": "2025-12-07T13:10:00Z",
+    "description": "تکثیر تور"
+  },
+  {
+    "type": "received",
+    "amount": 2100000,
+    "date": "2025-12-06T10:05:00Z",
+    "description": "انتشار تور"
+  },
+  {
+    "type": "received",
+    "amount": 1400000,
+    "date": "2025-12-05T17:55:00Z",
+    "description": "تمدید تور"
+  },
+  {
+    "type": "received",
+    "amount": 6500000,
+    "date": "2025-12-04T14:30:00Z",
+    "description": "تکثیر تور"
+  },
+  {
+    "type": "received",
+    "amount": 820000,
+    "date": "2025-12-03T12:18:00Z",
+    "description": "آپلود تصویر"
+  },
+  {
+    "type": "received",
+    "amount": 3600000,
+    "date": "2025-12-02T08:45:00Z",
+    "description": "انتشار تور"
+  },
+  {
+    "type": "withdraw",
+    "amount": 15000000,
+    "date": "2025-12-01T11:00:00Z",
+    "description": "برداشت به حساب بانکی"
+  },
+  {
+    "type": "received",
+    "amount": 2450000,
+    "date": "2025-11-30T20:15:00Z",
+    "description": "تمدید تور"
+  },
+  {
+    "type": "received",
+    "amount": 5300000,
+    "date": "2025-11-29T15:40:00Z",
+    "description": "تکثیر تور"
+  },
+  {
+    "type": "received",
+    "amount": 1100000,
+    "date": "2025-11-28T09:25:00Z",
+    "description": "آپلود تصویر"
+  },
+  {
+    "type": "received",
+    "amount": 3850000,
+    "date": "2025-11-27T18:10:00Z",
+    "description": "انتشار تور"
+  }
+]

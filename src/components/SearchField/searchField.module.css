@@ -1,0 +1,48 @@
+.root {
+  position: relative;
+  width: 100%;
+  margin-block: 21px;
+}
+
+.input {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-divider);
+  height: 60px;
+  width: 100%;
+  border-radius: var(--round-radius);
+  padding: 17.5px calc(20px + 20px + 8px);
+  font-family: Yekan Bakh FaNum;
+  font-weight: 500;
+  font-style: medium;
+  font-size: 14px;
+  line-height: 24px;
+  outline: none;
+  &::placeholder {
+    color: var(--color-text-400);
+  }
+  &:focus {
+    background-color: #11a5e70d;
+    border: 1px solid var(--color-primary);
+    color: var(--color-text-900);
+  }
+}
+
+.icon {
+  --spacing: 20px;
+  pointer-events: none;
+  position: absolute;
+  right: var(--spacing);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-400);
+  &.end {
+    right: initial;
+    left: var(--spacing);
+  }
+}
+
+.clear {
+  color: var(--color-text-900);
+  cursor: pointer;
+  pointer-events: auto;
+}

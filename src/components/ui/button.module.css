@@ -1,0 +1,36 @@
+.base {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  /* SIZES */
+  &.small {
+    padding: 12px 20px;
+    border-radius: 12px;
+    /* TYPOGRAPHY */
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  &.large {
+    padding: 18px 47px;
+    border-radius: var(--round-radius);
+    height: 64px;
+    /* TYPOGRAPHY */
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  /* VARIANTS */
+  &.primary {
+    background-color: var(--color-primary);
+    color: var(--color-primary-contrast);
+  }
+
+  &.secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-secondary-contrast);
+  }
+}

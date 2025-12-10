@@ -1,0 +1,11 @@
+.base {
+  --size: 56px;
+  display: grid;
+  place-content: center;
+  width: var(--size);
+  height: var(--size);
+  background: var(--color-action);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--round-radius);
+  cursor: pointer;
+}

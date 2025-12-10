@@ -1,0 +1,44 @@
+:root {
+  --color-default: #f4f4f8;
+  --color-paper: #ffffff;
+  --color-action: #f4f7f9;
+  --color-card: #ffffff;
+
+  --color-primary: #10a5e7;
+  --color-primary-contrast: #ffffff;
+
+  --color-secondary: #2ed573;
+  --color-secondary-contrast: #ffffff;
+
+  --color-divider: #eeeef0;
+
+  --color-icon: #93a8c0;
+  --color-text-100: #eeeef0;
+  --color-text-300: #b9bac0;
+  --color-text-400: #93949d;
+  --color-text-500: #767681;
+  --color-text-800: #434349;
+  --color-text-900: #3f3f44;
+
+  --round-radius: 18px;
+
+  --breakpoint-mobile: 431px;
+  --breakpoint-desktop: 1440px;
+}
+
+@media screen and (width >= 1440px) {
+  :root {
+    --color-card: #f4f7f9;
+  }
+}
+
+body {
+  background-color: var(--color-default);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Yekan Bakh FaNum;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
